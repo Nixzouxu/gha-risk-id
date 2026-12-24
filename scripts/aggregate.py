@@ -63,7 +63,7 @@ for nama, jumlah in per_audit.most_common():
 teks += [
     "",
     "## Batas yang wajib disebut",
-    "- Sampel bukan acak: hanya akun yang mengisi lokasi Indonesia, maksimal 100 repo terbaru per akun.",
+    "- Sampel bukan acak: hanya akun yang mengisi lokasi Indonesia, maksimal 20 repo terbaru per akun.",
     "- Hanya repo publik dengan workflow. Hasil tidak mewakili seluruh ekosistem.",
     "- Mode offline: audit yang butuh data GitHub online tidak dijalankan.",
     "- Persentase belum dikoreksi dengan tingkat false positive.",
