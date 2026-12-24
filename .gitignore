@@ -1,0 +1,6 @@
+# Data mentah, token, dan hasil per repo tidak pernah di-commit
+data/
+.env
+.venv/
+__pycache__/
+*.sarif
