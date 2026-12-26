@@ -15,4 +15,3 @@
 - Kriteria TP: nilai bisa dikendalikan pihak luar DAN workflow berjalan dengan hak lebih besar (pull_request_target, issue_comment, issues, workflow_run, atau secret terpapar)
 - Kriteria LOW: pola benar tetapi hanya orang berhak tulis yang bisa mengisi nilai, atau penyerang tidak mendapat kemampuan baru (pull_request)
 - Kriteria FP: nilai aman atau dari sumber tepercaya
-- Hasil: TP 0, LOW 17, FP 13, tidak jelas 0. Cek pemicu berhak istimewa pada 30 repo: bersih
