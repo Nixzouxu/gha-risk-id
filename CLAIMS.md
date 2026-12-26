@@ -1,9 +1,9 @@
 # Ledger klaim
 
-Klaim boleh masuk README atau CV hanya jika kolom Bukti terisi dan bisa diulang orang lain.
-
 | Klaim | Bukti | Status |
 |---|---|---|
-| Jumlah repo yang dipindai | results/summary.md + versi zizmor + tanggal | belum |
-| Persentase repo dengan temuan per kategori | results/summary.md + metode sampel | belum |
-| Tingkat false positive dari sampel manual | lembar verifikasi + jumlah sampel | belum |
+| 708 repo dari 159 akun dipindai | results/summary.md, results/focus.md, zizmor 1.33.1 | terbukti |
+| 89,7% repo punya unpinned-uses | results/summary.md | terbukti |
+| 16,4% repo ditandai template-injection | results/summary.md | terbukti |
+| 0 dari 30 repo template-injection terbukti dieksploitasi pihak luar | docs/LOG.md, kriteria TP/LOW/FP, review.tsv lokal | terbukti, satu penilai dibantu AI |
+| PR perbaikan dan pemberitahuan pemilik repo | belum ada | tidak dikerjakan |

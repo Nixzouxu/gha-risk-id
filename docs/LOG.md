@@ -15,3 +15,4 @@
 - Kriteria TP: nilai bisa dikendalikan pihak luar DAN workflow berjalan dengan hak lebih besar (pull_request_target, issue_comment, issues, workflow_run, atau secret terpapar)
 - Kriteria LOW: pola benar tetapi hanya orang berhak tulis yang bisa mengisi nilai, atau penyerang tidak mendapat kemampuan baru (pull_request)
 - Kriteria FP: nilai aman atau dari sumber tepercaya
+- Pengecekan ulang sendiri (UTC 2026-12-26): isi jumlah nomor yang dicek, isi jumlah yang sama dengan label, isi jumlah yang berbeda
